@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your year in trips, as a film</title><meta name="description" content="Type your home and the places you went. Get a 3D travel film you can save as an MP4.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tiles.maps.eox.at https://s3.amazonaws.com https://elevation-tiles-prod.s3.amazonaws.com blob: data:; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#02040b"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="app.css"></head>
+<body><main>
+<section id="stage" aria-label="Film"><div id="frame"><canvas id="gl"></canvas><canvas id="ov"></canvas>
+  <div id="note" role="status">Loading the Earth</div>
+  <div id="work" hidden><p id="worksay"></p><div class="track"><i id="workbar"></i></div><button id="stop" class="quiet" type="button">Stop</button></div>
+  <div id="ctl" hidden><button id="play" type="button">Play</button><div id="bar" role="slider" tabindex="0" aria-label="Position in the film" aria-valuemin="0"><i></i></div><button id="edit" type="button">Edit trips</button></div></div></section>
+<section id="sheet"><header><h1>Your year in trips, as a film</h1><p>Type your home and the places you went. The globe draws each one as you add it.</p><button id="sample" class="link" type="button">Fill in an example</button></header>
+  <form id="form" autocomplete="off"><div class="top"><div class="field grow" id="home"></div><div class="field year"><label for="year">Year</label><input id="year" type="number" inputmode="numeric" min="1950" max="2100" step="1"></div></div>
+  <div id="trips"></div><button id="addtrip" class="add" type="button">Add another trip</button></form>
+  <footer><p>Your trips stay on this device. Nothing is uploaded, except that the map services see which map areas are loaded. A copied link contains your trips, so share it only with people who may see them.</p>
+  <p>Maps: <a href="https://cloudless.eox.at" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH, contains modified Copernicus Sentinel data 2020, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener">CC BY-NC-SA 4.0</a>, for non-commercial use. Heights: <a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">Terrain Tiles</a>. Places: <a href="https://www.geonames.org" rel="noopener">GeoNames</a>, CC BY 4.0, and Wikidata. Road and boat distances are estimates.</p></footer>
+  <div id="dock"><p id="sum" role="status"></p><div class="acts"><button id="make" class="main" type="button">Make my film</button><button id="save" class="main" type="button" hidden>Save video</button><button id="link" type="button" hidden>Copy link</button></div></div></section>
+</main><script src="app.js"></script></body></html>
